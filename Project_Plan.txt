@@ -1,0 +1,15 @@
+PMO PROJECT PLAN
+
+Project Name: IT Infrastructure Management
+
+Objective:
+Track and manage IT inventory centrally.
+
+Project Activities:
+1. Collect inventory details.
+2. Update asset information.
+3. Review asset availability.
+4. Maintain project documentation.
+5. Publish updates to GitHub.
+
+Project Status: In Progress
